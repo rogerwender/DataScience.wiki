@@ -1,2 +1,2 @@
-Welcome to the CientistaDeDados wiki!
+Comandos de referência Python 
 
